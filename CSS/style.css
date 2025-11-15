@@ -1,0 +1,202 @@
+/* 
+font-family: "PT Sans Caption", sans-serif;
+font-family: "Righteous", sans-serif;
+font-family: "Pacifico", cursive;
+ */
+
+ *{
+    box-sizing: border-box;
+}
+
+
+body {
+    margin: 0;
+    padding: 0;
+    color: white;
+    font-family: "PT Sans Caption", sans-serif;
+    background-color: rgb(46, 39, 28);
+}
+
+h1 {
+    font-size: 50px;
+    font-weight: 500;
+    font-family: "Pacifico", cursive;
+}
+
+main h1::before {
+    content: "";
+    position: absolute;
+    background-color: #fec260;;
+    width: 100%;
+    height: 25%;
+    left: 0;
+    bottom: 10px;
+    z-index: -1;
+    transition: height 350ms;
+}
+
+main h1:hover:before {
+    height: 50%;
+}
+
+.Bookmark__Content {
+    border-width: 2px 0;
+    border-style: dashed;
+    border-color: #352e28;
+}
+
+.Bookmark__Content h2 {
+    font-size: 25px;
+    font-weight: 500;
+    font-family:  "Righteous", sans-serif;
+    background-image: linear-gradient(to right, #3ca55c, #b5ac49);
+    -webkit-background-clip: text;
+    background-clip: text; 
+    -webkit-text-fill-color: transparent;
+}
+
+.Bookmark__Content label {
+    font-size: 16px;
+    font-weight: 600;
+
+}
+
+.Bookmark__Content input {
+    background-color: #121212;
+    color: white;
+}
+
+.Bookmark__Content input:focus {
+    color: white;
+}
+
+
+.Bookmark__Content input::placeholder {
+    color: rgb(140, 149, 158);
+}
+
+.form-control:focus {
+    color: #212529;
+    background-color: #121212;
+    border-color: #d99c39;
+    outline: 0;
+    box-shadow: 0 0 0 0.25rem #fec26055;
+}
+
+.Bookmark__Content button {
+    padding: 6px 48px;
+    background-color: #bb4120;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    outline: 0;
+    cursor: pointer;
+    transition: all .5s;
+}
+
+.Bookmark__Content button:hover {
+    background-color: #a03315;
+    outline: #d99c39 0.667px solid;
+}
+
+.container .Table {
+    background-color: rgb(30, 31, 32);
+}
+
+.container .Table thead {
+    height: 40px;
+
+}
+
+.container .Table tbody tr {
+    border-width: 1px 0;
+    border-style: solid;
+    border-color: rgb(59, 60, 60);
+    height: 50px;
+}
+
+.container .Table tbody .btnVisit,
+.container .Table tbody .btnDelete {
+    cursor: pointer;
+    padding: 6px 12px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    transition: all .5s;
+}
+
+.container .Table tbody .btnVisit {
+    background-color: #8a9e23;
+}
+
+.container .Table tbody .btnVisit:hover {
+    background-color: #6e8018;
+}
+
+.container .Table tbody .btnDelete {
+    background-color: #d30820;
+}
+
+.container .Table tbody .btnDelete:hover {
+    background-color: #ba081d;
+}
+
+
+/* box */
+
+
+.circles span {
+    width: 20px;
+    height: 20px;
+}
+
+.circles span:nth-child(1) {
+    background-color: #f15f5d;
+}
+
+.circles span:nth-child(2) {
+    background-color: #febe2e;
+}
+
+.circles span:nth-child(3) {
+        background-color: #4db748;
+}
+
+.header-box button i {
+    font-size: 28px; 
+    font-weight: 900;
+    color: white;
+    cursor: pointer;
+}
+
+
+.box-content {
+    background-color: #121212;
+    width: 500px;
+    z-index: 10;
+}
+
+.box-content p {
+    font-family: "Bree Serif", serif;
+    font-size: 21px;
+    font-weight: 400;
+    /* color: RGB(53, 46, 40); */
+    color:  #ECE2DA;
+
+}
+
+.box-content .rules li {
+    font-family: "PT Sans Caption", sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.box-content .rules i {
+    color: RGB(187, 65, 32);
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.box-info {
+    background-color: rgba(0, 0, 0, .4);
+}
